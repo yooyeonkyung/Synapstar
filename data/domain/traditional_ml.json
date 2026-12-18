@@ -1,0 +1,401 @@
+{
+  "domain": "traditional_ml",
+  "title": "Traditional Machine Learning",
+  "clusters": [
+    {"id": "foundations", "name": "Foundations"},
+    {"id": "core_ml", "name": "Core ML"},
+    {"id": "linear_regression", "name": "Linear Regression"},
+    {"id": "logistic_regression", "name": "Logistic Regression"},
+    {"id": "decision_tree", "name": "Decision Tree"},
+    {"id": "naive_bayes", "name": "Naive Bayes"}
+  ],
+  "concepts": [
+    {
+      "id": "probability_basics",
+      "name": "Probability Basics",
+      "definition": "Sample spaces, events, and the axioms that assign each event a probability between 0 and 1.",
+      "cluster": "foundations",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "conditional_probability",
+      "name": "Conditional Probability",
+      "definition": "The probability of an event given that another event has occurred: P(A|B) = P(A, B) / P(B).",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["probability_basics"]
+    },
+    {
+      "id": "bayes_theorem",
+      "name": "Bayes' Theorem",
+      "definition": "Reverses a conditional probability: P(A|B) = P(B|A) P(A) / P(B), updating a prior into a posterior.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["conditional_probability"]
+    },
+    {
+      "id": "conditional_independence",
+      "name": "Conditional Independence",
+      "definition": "A and B are independent given C when P(A, B | C) = P(A | C) P(B | C).",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["conditional_probability"]
+    },
+    {
+      "id": "expectation_variance",
+      "name": "Expectation and Variance",
+      "definition": "The mean of a random variable and the expected squared deviation from that mean.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["probability_basics"]
+    },
+    {
+      "id": "vectors_matrices",
+      "name": "Vectors and Matrices",
+      "definition": "Linear algebra objects for representing data and parameters; dot products, matrix multiplication, transpose, inverse.",
+      "cluster": "foundations",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "derivatives_gradients",
+      "name": "Derivatives and Gradients",
+      "definition": "Rates of change of a function; the gradient is the vector of partial derivatives pointing in the direction of steepest increase.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "gradient_descent",
+      "prerequisites": []
+    },
+    {
+      "id": "loss_function",
+      "name": "Loss Function",
+      "definition": "A function measuring how far a model's predictions are from the true targets; training minimizes it.",
+      "cluster": "foundations",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "gradient_descent",
+      "name": "Gradient Descent",
+      "definition": "Iteratively updates parameters in the direction of the negative gradient of the loss, scaled by a learning rate.",
+      "cluster": "foundations",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["derivatives_gradients", "loss_function"]
+    },
+    {
+      "id": "mse",
+      "name": "Mean Squared Error",
+      "definition": "The average of squared differences between predictions and targets; the standard regression loss.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "loss_function",
+      "prerequisites": ["loss_function"]
+    },
+    {
+      "id": "log_loss_cross_entropy",
+      "name": "Log Loss / Cross-Entropy",
+      "definition": "The negative log-likelihood of the true labels under predicted probabilities; penalizes confident wrong predictions heavily.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "loss_function",
+      "prerequisites": ["loss_function", "probability_basics"]
+    },
+    {
+      "id": "entropy",
+      "name": "Entropy",
+      "definition": "A measure of uncertainty in a distribution: H = -Σ p log p; highest when outcomes are equally likely.",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["probability_basics"]
+    },
+    {
+      "id": "gini_impurity",
+      "name": "Gini Impurity",
+      "definition": "The probability of misclassifying a random sample if labeled according to the node's class distribution: 1 - Σ p².",
+      "cluster": "foundations",
+      "level": "subtopic",
+      "parent": "probability_basics",
+      "prerequisites": ["probability_basics"]
+    },
+    {
+      "id": "supervised_learning",
+      "name": "Supervised Learning",
+      "definition": "Learning a mapping from inputs to known labels using labeled examples, for regression or classification.",
+      "cluster": "core_ml",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": []
+    },
+    {
+      "id": "train_val_test_split",
+      "name": "Train / Validation / Test Split",
+      "definition": "Partitioning data to fit models, tune choices, and estimate final generalization on unseen data.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "supervised_learning",
+      "prerequisites": ["supervised_learning"]
+    },
+    {
+      "id": "overfitting_underfitting",
+      "name": "Overfitting and Underfitting",
+      "definition": "Overfitting memorizes training noise and generalizes poorly; underfitting is too simple to capture the pattern.",
+      "cluster": "core_ml",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["train_val_test_split"]
+    },
+    {
+      "id": "bias_variance_tradeoff",
+      "name": "Bias-Variance Tradeoff",
+      "definition": "Expected error decomposes into bias, variance, and noise; reducing one often increases the other.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "overfitting_underfitting",
+      "prerequisites": ["overfitting_underfitting", "expectation_variance"]
+    },
+    {
+      "id": "regularization_l1_l2",
+      "name": "L1 / L2 Regularization",
+      "definition": "Adding a penalty on parameter size to the loss; L1 encourages sparsity, L2 shrinks weights smoothly.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "overfitting_underfitting",
+      "prerequisites": ["overfitting_underfitting", "loss_function"]
+    },
+    {
+      "id": "cross_validation",
+      "name": "Cross-Validation",
+      "definition": "Rotating which fold is held out to get a more reliable estimate of generalization performance.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "supervised_learning",
+      "prerequisites": ["train_val_test_split"]
+    },
+    {
+      "id": "feature_scaling",
+      "name": "Feature Scaling",
+      "definition": "Standardizing or normalizing features to comparable ranges, which helps gradient-based and distance-based methods.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "supervised_learning",
+      "prerequisites": ["vectors_matrices"]
+    },
+    {
+      "id": "confusion_matrix",
+      "name": "Confusion Matrix",
+      "definition": "A table of true/false positives and negatives that summarizes a classifier's predictions against true labels.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "classification_metrics",
+      "prerequisites": ["supervised_learning"]
+    },
+    {
+      "id": "classification_metrics",
+      "name": "Classification Metrics",
+      "definition": "Accuracy, precision, recall, and F1, derived from the confusion matrix to evaluate classifiers.",
+      "cluster": "core_ml",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["confusion_matrix"]
+    },
+    {
+      "id": "roc_auc",
+      "name": "ROC Curve and AUC",
+      "definition": "The true-positive vs. false-positive rate across thresholds; AUC summarizes ranking quality in one number.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "classification_metrics",
+      "prerequisites": ["classification_metrics"]
+    },
+    {
+      "id": "regression_metrics",
+      "name": "Regression Metrics",
+      "definition": "MSE, MAE, and R² for measuring how well continuous predictions match targets.",
+      "cluster": "core_ml",
+      "level": "subtopic",
+      "parent": "supervised_learning",
+      "prerequisites": ["mse"]
+    },
+    {
+      "id": "linear_regression",
+      "name": "Linear Regression",
+      "definition": "Models a continuous target as a weighted sum of features plus a bias, fit by minimizing squared error.",
+      "cluster": "linear_regression",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["supervised_learning", "mse", "vectors_matrices"]
+    },
+    {
+      "id": "ols_normal_equation",
+      "name": "OLS and the Normal Equation",
+      "definition": "The closed-form least-squares solution w = (XᵀX)⁻¹Xᵀy.",
+      "cluster": "linear_regression",
+      "level": "subtopic",
+      "parent": "linear_regression",
+      "prerequisites": ["linear_regression", "vectors_matrices"]
+    },
+    {
+      "id": "linear_regression_gd",
+      "name": "Linear Regression with Gradient Descent",
+      "definition": "Fitting linear regression weights iteratively by following the gradient of the MSE loss.",
+      "cluster": "linear_regression",
+      "level": "subtopic",
+      "parent": "linear_regression",
+      "prerequisites": ["linear_regression", "gradient_descent"]
+    },
+    {
+      "id": "linear_regression_assumptions",
+      "name": "Linear Regression Assumptions",
+      "definition": "Linearity, independent errors, constant error variance, and normally distributed errors; violations affect inference.",
+      "cluster": "linear_regression",
+      "level": "subtopic",
+      "parent": "linear_regression",
+      "prerequisites": ["linear_regression"]
+    },
+    {
+      "id": "ridge_lasso",
+      "name": "Ridge and Lasso",
+      "definition": "Linear regression with L2 (ridge) or L1 (lasso) penalties to reduce overfitting; lasso can zero out coefficients.",
+      "cluster": "linear_regression",
+      "level": "subtopic",
+      "parent": "linear_regression",
+      "prerequisites": ["linear_regression", "regularization_l1_l2"]
+    },
+    {
+      "id": "sigmoid",
+      "name": "Sigmoid Function",
+      "definition": "σ(z) = 1 / (1 + e⁻ᶻ), which squashes any real number into the range (0, 1).",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": []
+    },
+    {
+      "id": "odds_log_odds",
+      "name": "Odds and Log-Odds",
+      "definition": "Odds = p / (1 - p); log-odds (logit) maps probabilities onto the whole real line.",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": ["probability_basics"]
+    },
+    {
+      "id": "logistic_regression",
+      "name": "Logistic Regression",
+      "definition": "A linear model whose output passes through a sigmoid to give a class probability, trained with log loss.",
+      "cluster": "logistic_regression",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["linear_regression", "sigmoid", "log_loss_cross_entropy"]
+    },
+    {
+      "id": "logistic_regression_training",
+      "name": "Training Logistic Regression",
+      "definition": "Minimizing log loss with gradient descent, since there is no closed-form solution.",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": ["logistic_regression", "gradient_descent"]
+    },
+    {
+      "id": "decision_boundary",
+      "name": "Decision Boundary",
+      "definition": "The surface where the predicted probability crosses the threshold; linear for logistic regression.",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": ["logistic_regression"]
+    },
+    {
+      "id": "logistic_coefficient_interpretation",
+      "name": "Interpreting Logistic Coefficients",
+      "definition": "A coefficient is the change in log-odds per unit of its feature; its exponent is an odds ratio.",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": ["logistic_regression", "odds_log_odds"]
+    },
+    {
+      "id": "softmax_multiclass",
+      "name": "Softmax and Multiclass",
+      "definition": "Generalizes logistic regression to K classes by normalizing exponentiated scores into a probability distribution.",
+      "cluster": "logistic_regression",
+      "level": "subtopic",
+      "parent": "logistic_regression",
+      "prerequisites": ["logistic_regression"]
+    },
+    {
+      "id": "information_gain",
+      "name": "Information Gain",
+      "definition": "The reduction in entropy achieved by splitting data on a feature; used to choose tree splits.",
+      "cluster": "decision_tree",
+      "level": "subtopic",
+      "parent": "decision_tree",
+      "prerequisites": ["entropy"]
+    },
+    {
+      "id": "decision_tree",
+      "name": "Decision Tree",
+      "definition": "Recursively splits data on feature thresholds that best purify the labels, producing a tree of rules.",
+      "cluster": "decision_tree",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["supervised_learning", "information_gain", "gini_impurity"]
+    },
+    {
+      "id": "tree_pruning_depth",
+      "name": "Pruning and Depth Control",
+      "definition": "Limiting depth or removing weak branches so a tree does not overfit its training data.",
+      "cluster": "decision_tree",
+      "level": "subtopic",
+      "parent": "decision_tree",
+      "prerequisites": ["decision_tree", "overfitting_underfitting"]
+    },
+    {
+      "id": "regression_tree",
+      "name": "Regression Tree",
+      "definition": "A decision tree for continuous targets that chooses splits to minimize squared error and predicts leaf means.",
+      "cluster": "decision_tree",
+      "level": "subtopic",
+      "parent": "decision_tree",
+      "prerequisites": ["decision_tree", "mse"]
+    },
+    {
+      "id": "naive_bayes",
+      "name": "Naive Bayes",
+      "definition": "A classifier applying Bayes' theorem with the assumption that features are conditionally independent given the class.",
+      "cluster": "naive_bayes",
+      "level": "topic",
+      "parent": null,
+      "prerequisites": ["bayes_theorem", "conditional_independence", "supervised_learning"]
+    },
+    {
+      "id": "laplace_smoothing",
+      "name": "Laplace Smoothing",
+      "definition": "Adding a pseudo-count to every feature count so unseen feature values do not get zero probability.",
+      "cluster": "naive_bayes",
+      "level": "subtopic",
+      "parent": "naive_bayes",
+      "prerequisites": ["naive_bayes"]
+    },
+    {
+      "id": "nb_variants",
+      "name": "Naive Bayes Variants",
+      "definition": "Gaussian, Multinomial, and Bernoulli Naive Bayes, which differ in how they model feature likelihoods.",
+      "cluster": "naive_bayes",
+      "level": "subtopic",
+      "parent": "naive_bayes",
+      "prerequisites": ["naive_bayes"]
+    }
+  ]
+}

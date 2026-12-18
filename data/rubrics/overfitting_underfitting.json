@@ -1,0 +1,44 @@
+{
+  "concept_id": "overfitting_underfitting",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Overfitting: the model fits noise or specifics of the training data and generalizes poorly (low train error, high validation error)."
+    },
+    {
+      "id": "kp2",
+      "text": "Underfitting: the model is too simple to capture the pattern (high train and validation error)."
+    },
+    {
+      "id": "kp3",
+      "text": "Model complexity and the amount of training data influence which one occurs."
+    },
+    {
+      "id": "kp4",
+      "text": "Remedies for overfitting include more data, regularization, simpler models, or early stopping; for underfitting, more expressive models or better features."
+    }
+  ],
+  "acceptable_variations": [
+    "Relating overfitting to high variance and underfitting to high bias is acceptable and a plus."
+  ],
+  "misconceptions": [
+    {
+      "tag": "more_complex_always_better",
+      "description": "Believes a more complex model is always better."
+    },
+    {
+      "tag": "low_train_error_is_good",
+      "description": "Judges a model only by low training error."
+    },
+    {
+      "tag": "overfit_fix_more_features",
+      "description": "Believes adding more features fixes overfitting."
+    }
+  ],
+  "example_questions": {
+    "definition": "What are overfitting and underfitting, and how can you tell them apart?",
+    "application": "Train error is 2% and validation error is 25%. What is happening and what would you try?",
+    "misconception": "A colleague proposes adding many more polynomial features to fix a model that performs poorly on validation data but very well on training data. Is that a good idea?"
+  }
+}

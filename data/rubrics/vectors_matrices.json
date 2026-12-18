@@ -1,0 +1,40 @@
+{
+  "concept_id": "vectors_matrices",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "A dataset can be represented as a matrix X with one row per example and one column per feature."
+    },
+    {
+      "id": "kp2",
+      "text": "Model parameters can be represented as a vector w, and predictions for all examples as Xw."
+    },
+    {
+      "id": "kp3",
+      "text": "The dot product of two vectors is the sum of element-wise products."
+    },
+    {
+      "id": "kp4",
+      "text": "Matrix multiplication requires compatible shapes: (n×d)(d×k) gives (n×k)."
+    }
+  ],
+  "acceptable_variations": [
+    "Using index notation (Σ_j x_ij w_j) instead of matrix notation is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "elementwise_matmul",
+      "description": "Confuses matrix multiplication with element-wise multiplication."
+    },
+    {
+      "tag": "ignore_shapes",
+      "description": "Ignores shape compatibility when multiplying matrices."
+    }
+  ],
+  "example_questions": {
+    "definition": "How are vectors and matrices used to represent data and model parameters in machine learning?",
+    "application": "X has 100 rows and 5 columns, and w has 5 entries. What is the shape of Xw and what does each entry mean?",
+    "misconception": "Is multiplying two matrices the same as multiplying their matching entries? Explain."
+  }
+}

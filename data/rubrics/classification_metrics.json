@@ -1,0 +1,48 @@
+{
+  "concept_id": "classification_metrics",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Accuracy is the fraction of correct predictions."
+    },
+    {
+      "id": "kp2",
+      "text": "Precision = TP / (TP + FP): of predicted positives, how many are actually positive."
+    },
+    {
+      "id": "kp3",
+      "text": "Recall = TP / (TP + FN): of actual positives, how many were found."
+    },
+    {
+      "id": "kp4",
+      "text": "F1 is the harmonic mean of precision and recall."
+    },
+    {
+      "id": "kp5",
+      "text": "With class imbalance, accuracy can be misleading; the right metric depends on the cost of false positives vs false negatives."
+    }
+  ],
+  "acceptable_variations": [
+    "Explaining with a concrete example (e.g. disease screening) instead of formulas is acceptable if the meaning is correct."
+  ],
+  "misconceptions": [
+    {
+      "tag": "accuracy_enough",
+      "description": "Believes accuracy is sufficient even with heavy class imbalance."
+    },
+    {
+      "tag": "precision_recall_swapped",
+      "description": "Swaps the definitions of precision and recall."
+    },
+    {
+      "tag": "f1_is_average",
+      "description": "Describes F1 as the arithmetic mean of precision and recall."
+    }
+  ],
+  "example_questions": {
+    "definition": "Define accuracy, precision, recall, and F1.",
+    "application": "In cancer screening, would you prioritize precision or recall? Explain why.",
+    "misconception": "Only 1% of transactions are fraud. A model predicts 'not fraud' for everything and gets 99% accuracy. Is it a good model?"
+  }
+}

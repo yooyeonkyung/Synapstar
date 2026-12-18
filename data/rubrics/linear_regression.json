@@ -1,0 +1,44 @@
+{
+  "concept_id": "linear_regression",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Linear regression models a continuous target as a weighted sum of features plus an intercept: ŷ = w·x + b."
+    },
+    {
+      "id": "kp2",
+      "text": "Parameters are fit by minimizing squared error (MSE) between predictions and targets."
+    },
+    {
+      "id": "kp3",
+      "text": "It can be solved in closed form (normal equation) or iteratively (gradient descent)."
+    },
+    {
+      "id": "kp4",
+      "text": "Each coefficient is the expected change in the target per unit change in that feature, holding other features fixed."
+    }
+  ],
+  "acceptable_variations": [
+    "Mentioning that 'linear' refers to linearity in the parameters (features can be transformed) is a plus."
+  ],
+  "misconceptions": [
+    {
+      "tag": "linear_in_features_only",
+      "description": "Believes linear regression cannot model any curve, even with transformed features."
+    },
+    {
+      "tag": "coef_is_importance",
+      "description": "Treats raw coefficient size as feature importance regardless of feature scale."
+    },
+    {
+      "tag": "for_classification",
+      "description": "Believes linear regression is the standard method for classification."
+    }
+  ],
+  "example_questions": {
+    "definition": "What is linear regression and how are its parameters learned?",
+    "application": "A model predicts price = 50,000 + 300 × size_m2. How do you interpret 300, and what would it predict for 80 m²?",
+    "misconception": "Can linear regression only fit straight lines? Explain."
+  }
+}

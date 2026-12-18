@@ -1,0 +1,44 @@
+{
+  "concept_id": "decision_tree",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "A decision tree recursively splits the data on feature thresholds to make predictions."
+    },
+    {
+      "id": "kp2",
+      "text": "Each split is chosen to make child nodes as pure as possible, measured by impurity such as entropy (information gain) or Gini."
+    },
+    {
+      "id": "kp3",
+      "text": "Leaves give predictions: the majority class for classification or the mean for regression."
+    },
+    {
+      "id": "kp4",
+      "text": "Deep trees overfit easily, so depth limits or pruning are used."
+    }
+  ],
+  "acceptable_variations": [
+    "Describing the tree as a sequence of if-then rules is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "tree_needs_scaling",
+      "description": "Believes decision trees require feature scaling."
+    },
+    {
+      "tag": "deeper_is_better",
+      "description": "Believes a deeper tree is always more accurate on new data."
+    },
+    {
+      "tag": "random_splits",
+      "description": "Believes splits are chosen randomly or in feature order."
+    }
+  ],
+  "example_questions": {
+    "definition": "How does a decision tree decide where to split, and how does it make a prediction?",
+    "application": "A fully grown tree has 100% training accuracy but performs poorly on test data. Why, and what would you change?",
+    "misconception": "Should you standardize features before training a decision tree? Explain."
+  }
+}

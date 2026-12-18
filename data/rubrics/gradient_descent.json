@@ -1,0 +1,49 @@
+{
+  "concept_id": "gradient_descent",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Gradient descent minimizes a function by repeatedly updating parameters in the direction of the negative gradient."
+    },
+    {
+      "id": "kp2",
+      "text": "Update rule: θ ← θ - η ∇L(θ), where η is the learning rate."
+    },
+    {
+      "id": "kp3",
+      "text": "The learning rate controls step size: too large can overshoot or diverge, too small converges slowly."
+    },
+    {
+      "id": "kp4",
+      "text": "It may converge to a local minimum for non-convex functions; for convex losses it reaches the global minimum."
+    },
+    {
+      "id": "kp5",
+      "text": "Variants: batch, stochastic, and mini-batch gradient descent differ in how much data each update uses."
+    }
+  ],
+  "acceptable_variations": [
+    "Explaining with a 'walking downhill' analogy is acceptable if the direction (negative gradient) is correct.",
+    "Writing the update for a single weight instead of a vector is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "move_along_gradient",
+      "description": "Updates parameters in the direction of the gradient (ascent) instead of against it."
+    },
+    {
+      "tag": "bigger_lr_always_faster",
+      "description": "Believes a larger learning rate always speeds up convergence."
+    },
+    {
+      "tag": "always_global_minimum",
+      "description": "Believes gradient descent always finds the global minimum."
+    }
+  ],
+  "example_questions": {
+    "definition": "Explain how gradient descent works, including the update rule.",
+    "application": "Your training loss goes up and oscillates wildly after each epoch. What is the most likely cause and how would you fix it?",
+    "misconception": "Someone says: 'Gradient descent always finds the best possible parameters.' When is this true and when is it not?"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "concept_id": "supervised_learning",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Supervised learning learns a mapping from inputs (features) to outputs (labels) using labeled examples."
+    },
+    {
+      "id": "kp2",
+      "text": "Regression predicts continuous values; classification predicts discrete classes."
+    },
+    {
+      "id": "kp3",
+      "text": "The goal is to generalize to new, unseen data, not just to fit the training data."
+    },
+    {
+      "id": "kp4",
+      "text": "Model performance must therefore be evaluated on data not used for training."
+    }
+  ],
+  "acceptable_variations": [
+    "Mentioning that labels are 'ground truth' or 'targets' is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "memorize_is_goal",
+      "description": "Believes the goal is to perfectly fit the training data."
+    },
+    {
+      "tag": "clustering_is_supervised",
+      "description": "Classifies unlabeled tasks such as clustering as supervised learning."
+    },
+    {
+      "tag": "evaluate_on_train",
+      "description": "Believes training-set performance is a good estimate of real performance."
+    }
+  ],
+  "example_questions": {
+    "definition": "What is supervised learning, and how do regression and classification differ?",
+    "application": "You want to predict whether a customer will cancel their subscription next month. Frame this as a supervised learning problem: what are the inputs, label, and task type?",
+    "misconception": "A model gets 100% accuracy on its training data. Does that mean it is a good model? Explain."
+  }
+}

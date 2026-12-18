@@ -1,0 +1,44 @@
+{
+  "concept_id": "naive_bayes",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Naive Bayes classifies by computing P(class | features) with Bayes' theorem."
+    },
+    {
+      "id": "kp2",
+      "text": "It assumes features are conditionally independent given the class (the 'naive' assumption)."
+    },
+    {
+      "id": "kp3",
+      "text": "This lets the likelihood factor into a product of per-feature probabilities, making training and prediction fast."
+    },
+    {
+      "id": "kp4",
+      "text": "It predicts the class with the highest posterior; it works well for text despite the assumption often being violated."
+    }
+  ],
+  "acceptable_variations": [
+    "Writing P(c|x) ∝ P(c) Π P(x_i|c) without the normalizing constant is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "features_fully_independent",
+      "description": "States the assumption as features being independent overall rather than conditionally on the class."
+    },
+    {
+      "tag": "naive_means_bad",
+      "description": "Believes the violated independence assumption makes Naive Bayes useless."
+    },
+    {
+      "tag": "zero_prob_ok",
+      "description": "Ignores that an unseen feature value gives zero probability without smoothing."
+    }
+  ],
+  "example_questions": {
+    "definition": "How does Naive Bayes classify an example, and what is 'naive' about it?",
+    "application": "In a spam filter, the word 'free' appears in 30% of spam and 2% of normal emails. How does Naive Bayes use this information?",
+    "misconception": "Words in an email are clearly not independent. Does that mean Naive Bayes should not be used for spam filtering?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "concept_id": "probability_basics",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "A probability is a number between 0 and 1 assigned to an event."
+    },
+    {
+      "id": "kp2",
+      "text": "The probabilities of all possible outcomes in the sample space sum to 1."
+    },
+    {
+      "id": "kp3",
+      "text": "The complement rule: P(not A) = 1 - P(A)."
+    },
+    {
+      "id": "kp4",
+      "text": "For mutually exclusive events, P(A or B) = P(A) + P(B); in general P(A or B) = P(A) + P(B) - P(A and B)."
+    }
+  ],
+  "acceptable_variations": [
+    "Describing probability as a long-run relative frequency or a degree of belief is acceptable.",
+    "Using percentages instead of 0–1 values is acceptable."
+  ],
+  "misconceptions": [
+    {
+      "tag": "prob_can_exceed_one",
+      "description": "Believes probabilities or summed outcome probabilities can exceed 1."
+    },
+    {
+      "tag": "add_any_events",
+      "description": "Adds probabilities of overlapping events without subtracting the intersection."
+    },
+    {
+      "tag": "gamblers_fallacy",
+      "description": "Believes past independent outcomes change the probability of the next one."
+    }
+  ],
+  "example_questions": {
+    "definition": "What is a probability, and what rules must any set of probabilities follow?",
+    "application": "A model outputs P(spam) = 0.7 and P(not spam) = 0.4 for the same email. What is wrong with this, and why?",
+    "misconception": "A fair coin landed heads five times in a row. Is tails now more likely on the next flip? Explain."
+  }
+}

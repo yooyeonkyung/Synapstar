@@ -1,0 +1,45 @@
+{
+  "concept_id": "loss_function",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "A loss function measures how wrong a model's prediction is compared with the true target."
+    },
+    {
+      "id": "kp2",
+      "text": "Training a model means choosing parameters that minimize the (average) loss over the training data."
+    },
+    {
+      "id": "kp3",
+      "text": "Different tasks use different losses, e.g. squared error for regression and log loss for classification."
+    },
+    {
+      "id": "kp4",
+      "text": "The choice of loss shapes model behaviour, e.g. squared error penalizes large errors heavily and is sensitive to outliers."
+    }
+  ],
+  "acceptable_variations": [
+    "Calling it a cost function or objective function is acceptable.",
+    "Distinguishing per-example loss from the averaged cost is a plus but not required."
+  ],
+  "misconceptions": [
+    {
+      "tag": "loss_is_accuracy",
+      "description": "Treats the loss as the same thing as an evaluation metric like accuracy."
+    },
+    {
+      "tag": "maximize_loss",
+      "description": "Believes training maximizes the loss."
+    },
+    {
+      "tag": "one_loss_fits_all",
+      "description": "Believes the same loss is appropriate for every task."
+    }
+  ],
+  "example_questions": {
+    "definition": "What is a loss function and what role does it play when training a model?",
+    "application": "You are predicting house prices and your data has a few extreme outliers. How might the choice between squared error and absolute error affect the model?",
+    "misconception": "A teammate says: 'Our loss is low, so accuracy must be high.' Is that necessarily true? Why or why not?"
+  }
+}

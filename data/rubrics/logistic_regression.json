@@ -1,0 +1,45 @@
+{
+  "concept_id": "logistic_regression",
+  "status": "draft",
+  "key_points": [
+    {
+      "id": "kp1",
+      "text": "Logistic regression is a classification model that outputs a probability of the positive class."
+    },
+    {
+      "id": "kp2",
+      "text": "It applies the sigmoid function to a linear combination of features: p = σ(w·x + b)."
+    },
+    {
+      "id": "kp3",
+      "text": "It is trained by minimizing log loss (cross-entropy), typically with gradient descent; there is no closed-form solution."
+    },
+    {
+      "id": "kp4",
+      "text": "A threshold (often 0.5) turns probabilities into class predictions, giving a linear decision boundary."
+    }
+  ],
+  "acceptable_variations": [
+    "Describing it as modeling the log-odds as a linear function of features is acceptable.",
+    "Mentioning softmax for multiclass extension is a plus."
+  ],
+  "misconceptions": [
+    {
+      "tag": "lr_is_regression",
+      "description": "Believes logistic regression predicts continuous values because of the name."
+    },
+    {
+      "tag": "trained_with_mse",
+      "description": "Believes logistic regression is trained with squared error."
+    },
+    {
+      "tag": "nonlinear_boundary",
+      "description": "Believes logistic regression produces a non-linear decision boundary without feature engineering."
+    }
+  ],
+  "example_questions": {
+    "definition": "What is logistic regression and how does it produce a prediction?",
+    "application": "A spam model outputs 0.83 for an email. What does this number mean, and how is it turned into a class label?",
+    "misconception": "Despite its name, is logistic regression a regression or a classification method? Explain."
+  }
+}
